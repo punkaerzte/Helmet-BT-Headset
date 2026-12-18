@@ -187,4 +187,12 @@ RX, board RX to adapter TX).
 
 ## Licence
 
-Design files and documentation are released under the MIT licence, see `LICENSE`.
+Copyright (c) 2026 punkaerzte.
+
+Design files and documentation are released under the
+[Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+licence (CC BY-NC-SA 4.0), see `LICENSE`.
+
+In short: you may build, copy and modify this design for **non-commercial** purposes,
+as long as you give credit and share your changes under the same licence.
+Commercial use, including selling boards or devices based on this design, is not permitted.
