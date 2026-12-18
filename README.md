@@ -176,12 +176,8 @@ RX, board RX to adapter TX).
 
 ## Known limitations
 
-- **Reset pin:** only a 100 nF capacitor is fitted. Microchip's evaluation board
-  also has a 4.7 kΩ pull-up to VDD_IO. The prototype works without it.
+
 - **Single button:** play / pause and volume are controlled from the phone.
-- **Antenna:** the copper keep-out around the module antenna is a compromise
-  dictated by the board outline. Range has not been measured.
-- **Microphone bias** uses 1 kΩ / 1 kΩ. The level may need adjusting in the DSP tool.
 - **No ESD diode on the button line**, unlike Microchip's reference design.
 - **Cold-charging thresholds** follow Microchip's table for the reference thermistor
   circuit. Verify the cut-off yourself before relying on it.
@@ -192,7 +188,3 @@ RX, board RX to adapter TX).
 ## Licence
 
 Design files and documentation are released under the MIT licence, see `LICENSE`.
-
-## Credits
-
-Designed by punkaerzte with the help of Claude (Anthropic).
